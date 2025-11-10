@@ -1,0 +1,189 @@
+[build-system]
+requires = ["setuptools>=42", "wheel", "pip"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tensorflow-pytorch-meta"
+dynamic = ["version"]
+requires-python = ">=3.9,<3.15"
+authors = [{ name = "Tim Hörmann", email = "pypi@audivir.de" }]
+description = "A meta-package installing PyTorch, TensorFlow, and CUDA."
+readme = "README.md"
+license = "MIT"
+
+[project.urls]
+Homepage = "https://github.com/audivir/tensorflow-pytorch-meta"
+Repository = "https://github.com/audivir/tensorflow-pytorch-meta"
+
+[project.optional-dependencies]
+v210v201 = ["torch==2.0.1", "tensorflow~=2.10.0", "numpy<2.0"]
+v210v231 = ["torch==2.3.1", "tensorflow~=2.10.0", 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"', "numpy<2.0"]
+v210v251 = ["torch==2.5.1", "tensorflow~=2.10.0", 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"', "numpy<2.0"]
+v210v271 = ["torch==2.7.1", "tensorflow~=2.10.0", 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"', "numpy<2.0"]
+v211v201 = ["torch==2.0.1", "tensorflow~=2.11.0", "numpy<2.0"]
+v211v231 = ["torch==2.3.1", "tensorflow~=2.11.0", 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"', "numpy<2.0"]
+v211v251 = ["torch==2.5.1", "tensorflow~=2.11.0", 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"', "numpy<2.0"]
+v211v271 = ["torch==2.7.1", "tensorflow~=2.11.0", 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"', "numpy<2.0"]
+v212v231 = ["torch==2.3.1", "tensorflow~=2.12.0", 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"']
+v212v251 = ["torch==2.5.1", "tensorflow~=2.12.0", 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"']
+v212v271 = ["torch==2.7.1", "tensorflow~=2.12.0", 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"']
+v214v231 = ["torch==2.3.1", "tensorflow~=2.14.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"']
+v214v251 = ["torch==2.5.1", "tensorflow~=2.14.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"']
+v214v271 = ["torch==2.7.1", "tensorflow~=2.14.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cuda-runtime-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cusparse-cu11; platform_system == "Linux" and platform_machine == "x86_64"', 'nvidia-cufft-cu11; platform_system == "Linux" and platform_machine == "x86_64"']
+v215v231 = ["torch==2.3.1", "tensorflow~=2.15.0", 'tensorflow-metal; platform_system == "Darwin"']
+v215v251 = ["torch==2.5.1", "tensorflow~=2.15.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v215v271 = ["torch==2.7.1", "tensorflow~=2.15.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v216v231 = ["torch==2.3.1", "tensorflow~=2.16.0", 'tensorflow-metal; platform_system == "Darwin"']
+v216v251 = ["torch==2.5.1", "tensorflow~=2.16.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v216v271 = ["torch==2.7.1", "tensorflow~=2.16.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v217v231 = ["torch==2.3.1", "tensorflow~=2.17.0", 'tensorflow-metal; platform_system == "Darwin"']
+v217v251 = ["torch==2.5.1", "tensorflow~=2.17.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v217v271 = ["torch==2.7.1", "tensorflow~=2.17.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=8.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v218v201 = ["torch==2.0.1", "tensorflow~=2.18.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu12~=9.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v218v231 = ["torch==2.3.1", "tensorflow~=2.18.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=9.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v218v271 = ["torch==2.7.1", "tensorflow~=2.18.0", 'tensorflow-metal; platform_system == "Darwin"']
+v219v201 = ["torch==2.0.1", "tensorflow~=2.19.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu12~=9.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v219v231 = ["torch==2.3.1", "tensorflow~=2.19.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=9.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v219v271 = ["torch==2.7.1", "tensorflow~=2.19.0", 'tensorflow-metal; platform_system == "Darwin"']
+v220v201 = ["torch==2.0.1", "tensorflow~=2.20.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu12~=9.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v220v231 = ["torch==2.3.1", "tensorflow~=2.20.0", 'tensorflow-metal; platform_system == "Darwin"', 'nvidia-cudnn-cu11~=9.0; platform_system == "Linux" and platform_machine == "x86_64"']
+v220v271 = ["torch==2.7.1", "tensorflow~=2.20.0", 'tensorflow-metal; platform_system == "Darwin"']
+
+[project.scripts]
+activate-tf = "tensorflow_pytorch_meta:activate_tf"
+
+[tool.setuptools]
+dynamic = { version = { attr = "tensorflow_pytorch_meta.__version__" } }
+py-modules = ["tensorflow_pytorch_meta"]
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
+disable_error_code = "import-untyped"
+enable_error_code = """type-arg,no-untyped-def,redundant-cast,redundant-self,comparison-overlap,
+                    no-untyped-call,no-any-return,no-any-unimported,unreachable,deprecated,redundant-expr,
+                    possibly-undefined,truthy-bool,truthy-iterable,ignore-without-code,
+                    unused-awaitable,unused-ignore,explicit-override,unimported-reveal,mutable-override,unimported-reveal,explicit-any"""
+
+# untyped definitions and calls
+disallow_untyped_calls = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+disallow_untyped_decorators = true
+
+# configuring warnings
+warn_redundant_casts = true
+warn_unused_ignores = true
+warn_no_return = true
+warn_return_any = true
+warn_unreachable = true
+
+exclude = ["build", "docs"]
+
+[tool.coverage.run]
+source = ["tests", "tensorflow_pytorch_meta"]
+command_line = "-m pytest"
+branch = true
+
+[tool.coverage.report]
+omit = ["_types.py"]
+exclude_also = ["if TYPE_CHECKING:", 'if __name__ == "__main__"', "@overload"]
+fail_under = 100
+show_missing = true
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = ["-ra", "--showlocals", "--strict-markers", "--strict-config"]
+xfail_strict = true
+log_cli_level = "INFO"
+filterwarnings = [
+  "error",
+  "ignore::pytest.PytestCacheWarning",
+  "ignore::DeprecationWarning",
+]
+testpaths = ["tests"]
+
+[tool.vulture]
+ignore_names = ["_*", "unused_*"]
+paths = [".whitelist", "tests", "tensorflow_pytorch_meta"]
+make_whitelist = true
+sort_by_size = true
+verbose = false
+
+[tool.ruff]
+fix = true
+show-fixes = true
+
+exclude = [".git", ".idea", ".mypy_cache", ".tox", ".venv", ".nox"]
+
+target-version = "py39"
+line-length = 100
+indent-width = 4
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = true
+
+[tool.ruff.lint]
+dummy-variable-rgx = "^(dummy_.*|unused_.*|_)$"
+
+select = ["ALL"]
+
+fixable = ["ALL"]
+
+ignore = [
+  "PLC0415",
+  "ISC001",  # implicit-str-concat
+  "COM812",  # missing-trailing-comma
+  # ALLOW PICKLE USE
+  "S301", # `pickle` and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue
+  # IGNORE TODO
+  # "TD002",  # Missing author in TODO; try: `# TODO(<author_name>): ...` or `# TODO @<author_name>: ...`
+  "TD003",  # Missing issue link on the line following this TODO
+  "FIX002", # Line contains TODO, consider resolving the issue
+  "FBT001", # Boolean-typed positional argument in function definition
+  "FBT002", # Boolean default positional argument
+  "FBT003", # Boolean positional value in function call
+  # "T201",  # `print` found
+  "NPY002", # Replace legacy `np.random.permutation` call with `np.random.Generator.permutation`
+  "ANN401", # Dynamically typed expressions (typing.Any) are disallowed in `**kwargs`
+  # EXCEPTIONS
+  "EM101",  # Exception must not use a string literal, assign to variable first
+  "EM102",  # Exception must not use an f-string literal, assign to variable first
+  "TRY003", # Avoid specifying long messages outside the exception class
+  "TRY300", # Use of else blocks in try/except
+  # DOCSTRINGS
+  #"D102",  # Missing docstring in public method
+  #"D103",  # Missing docstring in public function
+  "D105", # Missing docstring in magic method
+  # "D107",  # Missing docstring in `__init__`
+  #"D415",  # First line should end with a period, question mark, or exclamation point
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.pylint]
+max-args = 10
+
+[tool.ruff.lint.isort]
+required-imports = ["from __future__ import annotations"]
+split-on-trailing-comma = false
+
+[tool.ruff.lint.per-file-ignores]
+# Stub files for C extensions are allowed to have docstrings and overwrite __doc__, __version__, etc.
+"_*.pyi" = ["PYI021", "A"]
+
+# conf.py automatically created by Sphinx
+"docs/conf.py" = ["INP001", "D100", "ERA001", "A"]
+"noxfile.py" = ["INP001"]
+
+# Test files do not need to have docstrings at each test function
+# S101: assert, PLR2004: magic value comparison, T20: print statements
+"**/test_*.py" = ["INP001", "PLR2004", "S101", "D101", "D102", "D103", "T20"]
+"tests/**" = ["INP001", "PLR2004", "S101", "D101", "D102", "D103", "T20"]
